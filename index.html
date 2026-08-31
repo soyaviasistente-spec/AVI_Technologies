@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVI Technologies — Ecosistema de Software, Agentes IA y Desarrollo a la Medida</title>
+  
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="AVI Technologies — Ecosistema de Software, Agentes IA y Desarrollo a la Medida">
+  <meta name="description" content="Soluciones de software de vanguardia: Asistente Virtual Inteligente autónomo, City VPN con WireGuard, Sistemas POS multi-comercio, Optimización Windows y Desarrollo de Software a la Medida. Medellín, Colombia.">
+  <meta name="keywords" content="asistente virtual inteligente, software POS colombia, city vpn wireguard, desarrollo de software medellin, apps android play store, optimizacion windows">
+  <meta name="author" content="AVI Technologies">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://avitechnologies.co/">
+
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://avitechnologies.co/">
+  <meta property="og:title" content="AVI Technologies — Software de Vanguardia y Agentes Autónomos">
+  <meta property="og:description" content="Descubre el ecosistema AVI: Asistente autónomo con personalidad paisa, City VPN, POS comercial y desarrollo a la medida.">
+  <meta property="og:image" content="https://avitechnologies.co/assets/og/og-image.jpg">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="AVI Technologies">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://avitechnologies.co/">
+  <meta property="twitter:title" content="AVI Technologies — Software de Vanguardia y Agentes Autónomos">
+  <meta property="twitter:description" content="Descubre el ecosistema AVI: Asistente autónomo con personalidad paisa, City VPN, POS comercial y desarrollo a la medida.">
+  <meta property="twitter:image" content="https://avitechnologies.co/assets/og/og-image.jpg">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/design-tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://avitechnologies.co/#organization",
+        "name": "AVI Technologies",
+        "url": "https://avitechnologies.co/",
+        "logo": "https://avitechnologies.co/assets/og/og-image.jpg",
+        "description": "Empresa especializada en software autónomo, seguridad de redes, sistemas POS y desarrollo a la medida.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Medellín",
+          "addressRegion": "Antioquia",
+          "addressCountry": "CO"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "technical support",
+          "telephone": "+57-300-000-0000",
+          "availableLanguage": ["Spanish", "English"]
+        }
+      },
+      {
+        "@type": "LocalBusiness",
+        "name": "AVI Technologies",
+        "image": "https://avitechnologies.co/assets/og/og-image.jpg",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Medellín",
+          "addressRegion": "Antioquia",
+          "addressCountry": "CO"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "AVI - Asistente Virtual Inteligente",
+        "operatingSystem": "Windows, Android",
+        "applicationCategory": "BusinessApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "149000",
+          "priceCurrency": "COP"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Screenreader Announcement Region (A11y) -->
+  <div id="catalog-a11y-announcer" class="sr-only" aria-live="polite"></div>
+
+  <!-- =========================================================================
+       1. Site Header & Sticky Navbar
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Navegación principal">
+        
+        <!-- Brand Logo -->
+        <a href="#inicio" class="brand-logo" aria-label="AVI Technologies Inicio">
+          <div class="brand-icon-wrap" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div class="brand-text">AVI <span>Technologies</span></div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="nav-menu" id="primary-nav">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#avi-simulador" class="nav-link">Asistente AVI</a></li>
+          <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+          <li><a href="#optimizacion" class="nav-link">Optimización</a></li>
+          <li><a href="#cotizador" class="nav-link">Cotizador</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+
+        <!-- Action Controls -->
+        <div class="nav-actions">
+          <!-- Dual Currency Switcher -->
+          <div class="currency-switcher" role="group" aria-label="Seleccionar Moneda">
+            <button type="button" class="currency-btn" data-currency-btn="cop" aria-pressed="true" title="Precios en Pesos Colombianos">COP $</button>
+            <button type="button" class="currency-btn" data-currency-btn="usd" aria-pressed="false" title="Precios en Dólares Estadounidenses">USD $</button>
+          </div>
+
+          <a href="#cotizador" class="btn btn-primary btn-sm btn-quote">Cotizar Proyecto</a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú de navegación">
+            ☰
+          </button>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =======================================================================
+         2. Hero Section with Live AVI Assistant Simulator
+         ======================================================================= -->
+    <section id="inicio" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Left Column: Value Proposition -->
+          <div class="hero-content">
+            <div class="hero-badge-wrap">
+              <span class="badge badge-cyan badge-live-pulse">Ecosistema 2026</span>
+              <span class="badge badge-emerald">Medellín, Colombia</span>
+            </div>
+
+            <h1 class="hero-title">
+              Software de Vanguardia y <span class="text-gradient">Agentes Autónomos</span>
+            </h1>
+
+            <p class="hero-desc">
+              Impulsamos negocios y usuarios con tecnología de alto impacto: el asistente autónomo <strong>AVI</strong> con personalidad propia, privacidad con <strong>WireGuard</strong>, sistemas POS comerciales y desarrollo de ingeniería a la medida.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#catalogo" class="btn btn-primary btn-lg">Explorar Catálogo</a>
+              <a href="#cotizador" class="btn btn-secondary btn-lg">Cotizador Interactivo</a>
+            </div>
+
+            <div class="hero-trust-notes">
+              <div class="hero-trust-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-neon-green)" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Respuesta en &lt; 2 horas</span>
+              </div>
+              <div class="hero-trust-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Garantía de 30 Días</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Live AVI Simulator Card -->
+          <div class="hero-interactive-col" id="avi-simulador">
+            <div class="avi-simulator-card" role="region" aria-label="Simulador interactivo de AVI Assistant">
+              
+              <div class="simulator-header">
+                <div class="simulator-agent-info">
+                  <div class="agent-avatar" aria-hidden="true">AVI</div>
+                  <div class="agent-details">
+                    <h4>AVI — Asistente Autónomo</h4>
+                    <p><span class="badge-live-pulse"></span> Demo Interactiva</p>
+                  </div>
+                </div>
+                <span class="badge badge-cyan">v2.4 Core</span>
+              </div>
+
+              <!-- Animated Voice Waveform Canvas -->
+              <div class="orb-canvas-container">
+                <canvas id="avi-orb-canvas" width="400" height="140" aria-label="Visualizador interactivo de onda de voz"></canvas>
+              </div>
+
+              <!-- Dialog Output Box -->
+              <div class="simulator-dialog-box" id="avi-dialog-output" aria-live="polite">
+                <span class="dialog-speaker">AVI:</span>
+                <span class="dialog-text">Iniciando interfaz conversacional...</span>
+                <span class="dialog-cursor" aria-hidden="true"></span>
+              </div>
+
+              <!-- Transparent Fallback Action -->
+              <div class="simulator-fallback-action" id="avi-fallback-action">
+                <a href="#" id="avi-fallback-wa-link" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="width: 100%;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.972.53 1.776.813 2.796.813 3.183 0 5.769-2.587 5.769-5.766 0-3.18-2.586-5.766-5.769-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.823 0-3.539-.49-5.023-1.345l-5.977 1.564 1.592-5.823c-.933-1.529-1.468-3.324-1.468-5.244 0-5.514 4.486-10 10-10s10 4.486 10 10z"/></svg>
+                  Consultar esta duda con un Ingeniero en WhatsApp
+                </a>
+              </div>
+
+              <!-- Suggestion Chips for Real Business Cases -->
+              <div class="simulator-chips-wrap">
+                <div class="simulator-chips-label">Prueba rápida con casos reales:</div>
+                <div class="simulator-chips">
+                  <button type="button" class="chip-btn" data-avi-query="¿Qué puedes hacer en mi PC?">¿Qué haces en PC?</button>
+                  <button type="button" class="chip-btn" data-avi-query="Precios y suscripciones">Ver Precios</button>
+                  <button type="button" class="chip-btn" data-avi-query="Cotízame una app móvil Android">Crear App Android</button>
+                  <button type="button" class="chip-btn" data-avi-query="¿Cómo funciona el Sistema POS?">Sistema POS</button>
+                  <button type="button" class="chip-btn" data-avi-query="Optimizar mi Windows">Optimizar Windows</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. Credibility & Verifiable Metrics Bar
+         ======================================================================= -->
+    <section class="stats-bar-section" aria-label="Indicadores verificables de servicio">
+      <div class="container">
+        <div class="stats-grid">
+          
+          <div class="stat-item">
+            <div class="stat-number">Fundada <span>2025</span></div>
+            <div class="stat-label">Medellín, Antioquia, Colombia</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-number">&lt; <span>2 Horas</span></div>
+            <div class="stat-label">Tiempo promedio de respuesta técnica</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-number"><span>30 Días</span></div>
+            <div class="stat-label">Garantía de satisfacción y soporte</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-number"><span>WireGuard</span></div>
+            <div class="stat-label">Cifrado y Sandbox con Kill-Switch</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. Interactive Bento Grid Catalog
+         ======================================================================= -->
+    <section id="catalogo" class="catalog-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="badge badge-cyan">Catálogo de Soluciones</span>
+          <h2 class="section-title">Tecnología de Alto Rendimiento para tu Negocio</h2>
+          <p class="section-subtitle">Explora nuestras plataformas de software, herramientas de optimización y servicios de ingeniería a la medida.</p>
+        </div>
+
+        <!-- Filter Tabs (Accessible role="tablist") -->
+        <div class="filter-tabs" role="tablist" aria-label="Categorías de productos">
+          <button type="button" class="filter-tab-btn" role="tab" aria-selected="true" data-category-filter="all">Todos</button>
+          <button type="button" class="filter-tab-btn" role="tab" aria-selected="false" data-category-filter="ai">Inteligencia Artificial</button>
+          <button type="button" class="filter-tab-btn" role="tab" aria-selected="false" data-category-filter="security">Redes &amp; VPN</button>
+          <button type="button" class="filter-tab-btn" role="tab" aria-selected="false" data-category-filter="pos">Sistemas POS</button>
+          <button type="button" class="filter-tab-btn" role="tab" aria-selected="false" data-category-filter="tuning">Optimización</button>
+          <button type="button" class="filter-tab-btn" role="tab" aria-selected="false" data-category-filter="custom">A la Medida</button>
+        </div>
+
+        <!-- Bento Grid Container -->
+        <div class="bento-grid" id="catalog-bento-grid">
+          <!-- Dynamically populated via catalog.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. Windows Tuning & Benchmark Showcase Section
+         ======================================================================= -->
+    <section id="optimizacion" class="tuning-showcase-section">
+      <div class="container">
+        
+        <div class="tuning-grid">
+          
+          <div class="tuning-content">
+            <span class="badge badge-emerald">Ingeniería de Sistemas</span>
+            <h2 class="section-title" style="margin: 12px 0;">Optimización Profunda de Windows</h2>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              Recupera el 100% del potencial de tu equipo. Eliminamos telemetría innecesaria, bloatware y procesos en segundo plano para lograr mínima latencia DPC y máxima tasa de cuadros por segundo (FPS).
+            </p>
+
+            <div class="tuning-spec-list">
+              <div class="tuning-spec-card">
+                <div class="tuning-spec-info">
+                  <h4>Latencia DPC en Tiempo Real</h4>
+                  <p>Reducción drástica de micro-stuttering</p>
+                </div>
+                <div class="tuning-spec-val">&lt; 85 µs</div>
+              </div>
+
+              <div class="tuning-spec-card">
+                <div class="tuning-spec-info">
+                  <h4>Liberación de Memoria RAM</h4>
+                  <p>Procesos residuales depurados</p>
+                </div>
+                <div class="tuning-spec-val">-45% RAM</div>
+              </div>
+
+              <div class="tuning-spec-card">
+                <div class="tuning-spec-info">
+                  <h4>Arranque del Sistema</h4>
+                  <p>Tiempo de inicio acelerado</p>
+                </div>
+                <div class="tuning-spec-val">65% Más Rápido</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Benchmark Visualizer Card with Real Mockup -->
+          <div class="benchmark-visualizer-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+              <h3 style="font-size: 1.15rem;">Telemetría de Rendimiento Medida</h3>
+              <span class="badge badge-cyan">LatencyMon Benchmark</span>
+            </div>
+
+            <div class="card-mockup-wrap" style="height: 280px; margin: 0;">
+              <img src="assets/products/windows-tuning.jpg" alt="Panel de benchmark de optimización Windows" class="card-mockup-img" loading="lazy">
+            </div>
+
+            <div class="benchmark-methodology-note">
+              <strong>Metodología de prueba:</strong> Medición en equipo de pruebas Windows 11 Pro con LatencyMon v7.31 y Windows Performance Analyzer tras sesión de debloat y optimización de perfiles de energía.
+            </div>
+
+            <div style="margin-top: 16px; display: flex; justify-content: flex-end;">
+              <a href="https://wa.me/573000000000?text=Hola%20AVI%20Technologies,%20deseo%20agendar%20una%20optimizaci%C3%B3n%20profunda%20de%20mi%20computador%20con%20Windows" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Agendar Optimización ($75.000 COP)
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. Dynamic Custom Dev Project Quoter
+         ======================================================================= -->
+    <section id="cotizador" class="quoter-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="badge badge-purple">Presupuesto en Tiempo Real</span>
+          <h2 class="section-title">Calculadora de Proyectos a la Medida</h2>
+          <p class="section-subtitle">Configura los requerimientos de tu plataforma web, app móvil o software y obtén un estimado al instante.</p>
+        </div>
+
+        <div class="quoter-card">
+          
+          <!-- Quoter Form -->
+          <form id="project-quoter-form" onsubmit="return false;">
+            
+            <div class="quoter-form-group">
+              <label for="quote-project-type" class="quoter-label">1. Tipo de Solución</label>
+              <select id="quote-project-type" class="quoter-select">
+                <option value="web" selected>Plataforma Web / SaaS de Alto Rendimiento</option>
+                <option value="mobile">Aplicación Móvil Android (Google Play / APK)</option>
+                <option value="enterprise">Software Empresarial / Sistema a Medida</option>
+                <option value="automation">Bot de Automatización / Integración de APIs</option>
+              </select>
+            </div>
+
+            <div class="quoter-form-group">
+              <label class="quoter-label">2. Módulos e Integraciones Requeridas</label>
+              <div class="quoter-checkboxes">
+                <label class="quoter-check-item">
+                  <input type="checkbox" name="quote-features" value="auth" checked>
+                  <span>Autenticación &amp; Roles</span>
+                </label>
+                <label class="quoter-check-item">
+                  <input type="checkbox" name="quote-features" value="payments" checked>
+                  <span>Pasarela de Pagos</span>
+                </label>
+                <label class="quoter-check-item">
+                  <input type="checkbox" name="quote-features" value="admin">
+                  <span>Panel Administrativo</span>
+                </label>
+                <label class="quoter-check-item">
+                  <input type="checkbox" name="quote-features" value="notifications">
+                  <span>Notificaciones &amp; Email</span>
+                </label>
+                <label class="quoter-check-item">
+                  <input type="checkbox" name="quote-features" value="ai">
+                  <span>Módulo de IA / Agente</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="quoter-form-group">
+              <label for="quote-timeline" class="quoter-label">3. Plazo de Entrega Deseado</label>
+              <select id="quote-timeline" class="quoter-select">
+                <option value="standard" selected>Estándar (3 a 5 semanas) — Recomendado</option>
+                <option value="express">Prioritario / Express (1 a 2 semanas)</option>
+              </select>
+            </div>
+
+          </form>
+
+          <!-- Quoter Live Summary & Receipt -->
+          <div class="quoter-summary-box">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-subtle); padding-bottom: 10px;">
+                <h3 style="font-size: 1.15rem;">Resumen de Cotización</h3>
+                <span class="badge badge-cyan">Estimado</span>
+              </div>
+
+              <ul class="summary-items-list">
+                <li class="summary-item">
+                  <span>Tipo:</span>
+                  <strong id="summary-project-type" style="color: var(--text-primary);">Plataforma Web</strong>
+                </li>
+                <li class="summary-item">
+                  <span>Módulos:</span>
+                  <strong id="summary-features-count" style="color: var(--text-primary);">2 seleccionados</strong>
+                </li>
+                <li class="summary-item">
+                  <span>Entrega:</span>
+                  <strong id="summary-timeline-val" style="color: var(--text-primary);">Estándar</strong>
+                </li>
+              </ul>
+            </div>
+
+            <div class="summary-total-box">
+              <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Inversión Estimada:</div>
+              <div class="summary-total-price" id="summary-total-amount">$2.600.000 COP</div>
+              <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; margin-bottom: 14px;">
+                *Estimación preliminar sujeta a revisión técnica de requerimientos.
+              </p>
+
+              <a href="#" id="quote-whatsapp-btn" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width: 100%;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.972.53 1.776.813 2.796.813 3.183 0 5.769-2.587 5.769-5.766 0-3.18-2.586-5.766-5.769-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.823 0-3.539-.49-5.023-1.345l-5.977 1.564 1.592-5.823c-.933-1.529-1.468-3.324-1.468-5.244 0-5.514 4.486-10 10-10s10 4.486 10 10z"/></svg>
+                Solicitar Propuesta por WhatsApp
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. Contact & Legal Habeas Data Section
+         ======================================================================= -->
+    <section id="contacto" class="contact-section">
+      <div class="container">
+        
+        <div class="contact-grid">
+          
+          <!-- Contact Details -->
+          <div class="contact-info-card">
+            <span class="badge badge-cyan">Atención Inmediata</span>
+            <h2 class="section-title">Hablemos de tu Proyecto Tecnológico</h2>
+            <p style="color: var(--text-secondary); line-height: 1.6;">
+              ¿Tienes preguntas técnicas o requieres una demostración personalizada? Nuestro equipo en Medellín está disponible para responderte.
+            </p>
+
+            <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 10px;">
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--bg-surface-3); display: flex; align-items: center; justify-content: center; color: var(--accent-cyan);">
+                  📍
+                </div>
+                <div>
+                  <div style="font-size: 0.8rem; color: var(--text-muted);">Ubicación</div>
+                  <strong style="color: var(--text-primary);">Medellín, Antioquia, Colombia</strong>
+                </div>
+              </div>
+
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--bg-surface-3); display: flex; align-items: center; justify-content: center; color: var(--accent-cyan);">
+                  ⏱️
+                </div>
+                <div>
+                  <div style="font-size: 0.8rem; color: var(--text-muted);">Tiempo de Respuesta</div>
+                  <strong style="color: var(--text-primary);">&lt; 2 Horas en días hábiles</strong>
+                </div>
+              </div>
+
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--bg-surface-3); display: flex; align-items: center; justify-content: center; color: var(--accent-cyan);">
+                  💬
+                </div>
+                <div>
+                  <div style="font-size: 0.8rem; color: var(--text-muted);">Canal Prioritario</div>
+                  <strong style="color: var(--text-primary);">WhatsApp Business 24/7</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form (Habeas Data Ley 1581) -->
+          <form class="contact-form" id="main-contact-form" novalidate>
+            <h3 style="font-size: 1.25rem; font-weight: 700;">Envíanos un Mensaje Directo</h3>
+            
+            <!-- Honeypot anti-bot -->
+            <input type="text" name="website_url" id="form-honeypot" class="honeypot-field" tabindex="-1" autocomplete="off">
+
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Nombre Completo *</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="Tu nombre o empresa" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Correo Electrónico *</label>
+              <input type="email" id="contact-email" class="form-input" placeholder="tu@correo.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Mensaje o Requerimiento *</label>
+              <textarea id="contact-message" class="form-textarea" rows="4" placeholder="Cuéntanos qué solución o desarrollo necesitas..." required></textarea>
+            </div>
+
+            <!-- Mandatory Habeas Data Authorization (Ley 1581 de 2012) -->
+            <label class="legal-checkbox-label">
+              <input type="checkbox" id="habeas-data-check" required>
+              <span>Autorizo el tratamiento de mis datos personales conforme a la <a href="legal/privacidad.html" target="_blank">Política de Privacidad y Habeas Data</a> de AVI Technologies (Ley 1581 de 2012).</span>
+            </label>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 8px;">Enviar Mensaje</button>
+
+            <div id="contact-form-feedback" style="display: none;"></div>
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       8. Site Footer
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <a href="#inicio" class="brand-logo">
+            <div class="brand-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <div class="brand-text">AVI <span>Technologies</span></div>
+          </a>
+          <p style="color: var(--text-muted); line-height: 1.5;">
+            Ingeniería de software, plataformas de alto rendimiento y agentes de inteligencia artificial autónomos.
+          </p>
+          <div style="margin-top: 14px; font-size: 0.8rem; color: var(--text-muted);">
+            🇨🇴 Desarrollado con orgullo en Medellín, Colombia.
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Soluciones</h4>
+          <ul class="footer-links">
+            <li><a href="#avi-simulador">Asistente AVI</a></li>
+            <li><a href="#catalogo">City VPN (WireGuard)</a></li>
+            <li><a href="#catalogo">Sistema POS Comercial</a></li>
+            <li><a href="#optimizacion">Optimización Windows</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ingeniería</h4>
+          <ul class="footer-links">
+            <li><a href="#cotizador">Desarrollo Web</a></li>
+            <li><a href="#cotizador">Apps Móviles Android</a></li>
+            <li><a href="#cotizador">Software a la Medida</a></li>
+            <li><a href="#contacto">Soporte Técnico</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal &amp; Transparencia</h4>
+          <ul class="footer-links">
+            <li><a href="legal/terminos.html">Términos y Condiciones</a></li>
+            <li><a href="legal/privacidad.html">Política de Privacidad</a></li>
+            <li><a href="legal/cookies.html">Política de Cookies</a></li>
+            <li><a href="legal/reembolsos.html">Política de Reembolso</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 AVI Technologies. Todos los derechos reservados.</div>
+        <div style="display: flex; gap: 16px;">
+          <span>Privacidad Garantizada</span>
+          <span>•</span>
+          <span>Soporte Directo</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       9. Product Specs Modal (Accessible Dialog with Focus Trap)
+       ========================================================================= -->
+  <div class="modal-overlay" id="product-specs-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-product-title">
+    <div class="modal-content">
+      <button type="button" class="modal-close" data-modal-close aria-label="Cerrar ventana de detalles">✕</button>
+      
+      <div style="margin-bottom: 12px;">
+        <span class="badge badge-cyan">Ficha Técnica</span>
+        <h3 id="modal-product-title" style="font-size: 1.6rem; font-weight: 800; margin-top: 8px;">Título Producto</h3>
+        <p id="modal-product-tagline" style="color: var(--text-secondary); font-size: 0.95rem;"></p>
+      </div>
+
+      <div class="card-mockup-wrap" style="height: 240px; margin: 16px 0;">
+        <img id="modal-product-img" src="" alt="" class="card-mockup-img">
+      </div>
+
+      <div style="margin: 18px 0;">
+        <h4 style="font-size: 1rem; font-weight: 700; margin-bottom: 8px;">Características Principales:</h4>
+        <ul id="modal-product-features" class="product-features-list" style="margin-bottom: 16px;"></ul>
+      </div>
+
+      <div style="margin: 18px 0;">
+        <h4 style="font-size: 1rem; font-weight: 700; margin-bottom: 8px;">Especificaciones Técnicas:</h4>
+        <div id="modal-product-specs" style="background: var(--bg-surface-1); padding: 12px 16px; border-radius: var(--radius-md); border: 1px solid var(--border-subtle);"></div>
+      </div>
+
+      <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-subtle); padding-top: 16px; margin-top: 20px; flex-wrap: wrap; gap: 12px;">
+        <div>
+          <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Inversión:</span>
+          <div id="modal-product-price" style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; color: var(--text-primary);"></div>
+        </div>
+        <a href="#" id="modal-product-cta" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          Solicitar Cotización por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       10. Floating WhatsApp Action Button
+       ========================================================================= -->
+  <a href="https://wa.me/573000000000?text=Hola%20AVI%20Technologies,%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Abrir chat directo de WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.972.53 1.776.813 2.796.813 3.183 0 5.769-2.587 5.769-5.766 0-3.18-2.586-5.766-5.769-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.823 0-3.539-.49-5.023-1.345l-5.977 1.564 1.592-5.823c-.933-1.529-1.468-3.324-1.468-5.244 0-5.514 4.486-10 10-10s10 4.486 10 10z"/></svg>
+    <span>Chat WhatsApp</span>
+  </a>
+
+  <!-- ES Module Application Coordinator -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

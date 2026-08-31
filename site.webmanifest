@@ -1,0 +1,16 @@
+{
+  "name": "AVI Technologies",
+  "short_name": "AVI Tech",
+  "description": "Ecosistema de Software, Agentes IA y Desarrollo a la Medida",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060911",
+  "theme_color": "#00f2fe",
+  "icons": [
+    {
+      "src": "assets/og/og-image.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

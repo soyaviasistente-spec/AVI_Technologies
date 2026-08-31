@@ -5,7 +5,7 @@
 import { initCurrencySwitcher } from './currency.js';
 import { initA11y } from './a11y.js';
 import { initAviSimulator } from './avi-simulator.js';
-import { initCatalog } from './catalog.js';
+import { initCatalog, initHeroLedger } from './catalog.js';
 import { initQuoter } from './quoter.js';
 import { buildWhatsAppLink } from './data.js';
 
@@ -15,9 +15,14 @@ document.addEventListener('DOMContentLoaded', () => {
   initCurrencySwitcher();
   initAviSimulator();
   initCatalog();
+  initHeroLedger();
   initQuoter();
 
   // Static WhatsApp CTAs (dynamic ones are set by catalog.js / quoter.js / avi-simulator.js)
+  const heroWa = document.getElementById('hero-whatsapp-cta');
+  if (heroWa) {
+    heroWa.href = buildWhatsAppLink('Hola AVI Technologies, quiero más información sobre sus soluciones', 'hero_cta');
+  }
   const floatingWa = document.getElementById('floating-whatsapp-btn');
   if (floatingWa) {
     floatingWa.href = buildWhatsAppLink('Hola AVI Technologies, deseo más información sobre sus servicios', 'floating_button');

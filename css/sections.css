@@ -161,7 +161,7 @@
 .dialog-speaker {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  color: var(--accent-cyan);
+  color: var(--accent-amber);
   margin-bottom: 4px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -177,7 +177,7 @@
   display: inline-block;
   width: 7px;
   height: 15px;
-  background: var(--accent-cyan);
+  background: var(--accent-amber);
   margin-left: 4px;
   vertical-align: middle;
   animation: cursor-blink 1s infinite;
@@ -276,6 +276,101 @@
   .hero-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* Offering Ledger — the hero's product summary, rendered from PRODUCTS_DATA */
+.offering-ledger-card {
+  background: var(--bg-surface-1);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-modal), 0 0 50px rgba(0, 242, 254, 0.1);
+  overflow: hidden;
+}
+
+.offering-ledger-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-cyan);
+  letter-spacing: 0.03em;
+}
+
+.offering-ledger-currency-hint {
+  color: var(--text-muted);
+}
+
+.offering-ledger-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.offering-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  width: 100%;
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  transition: background var(--trans-fast);
+}
+
+.offering-row:last-child {
+  border-bottom: none;
+}
+
+.offering-row:hover,
+.offering-row:focus-visible {
+  background: var(--bg-glass-hover);
+}
+
+.offering-row-index {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-cyan);
+}
+
+.offering-row-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.offering-row-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.offering-row-spec {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.offering-row .product-price-box {
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   1b. AVI Assistant Live Simulator (own section, linked from nav/footer)
+   -------------------------------------------------------------------------- */
+.avi-simulator-section {
+  padding: 0 0 var(--space-3xl);
+}
+
+.avi-simulator-section-inner {
+  max-width: 640px;
+  margin: 0 auto;
 }
 
 /* --------------------------------------------------------------------------

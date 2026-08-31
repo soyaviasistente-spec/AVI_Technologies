@@ -19,6 +19,66 @@ export function initCatalog() {
   });
 }
 
+export function initHeroLedger() {
+  renderHeroLedger();
+
+  document.addEventListener('currency-changed', () => {
+    updateHeroLedgerPrices();
+  });
+}
+
+function renderHeroLedger() {
+  const container = document.getElementById('hero-offering-list');
+  if (!container) return;
+
+  const currency = getCurrency();
+
+  container.innerHTML = PRODUCTS_DATA.map((product, i) => {
+    const priceObj = product.prices[currency];
+    const formattedPrice = formatPrice(priceObj.amount, currency);
+
+    return `
+      <button type="button" class="offering-row" data-view-specs="${product.id}">
+        <span class="offering-row-index">0${i + 1}</span>
+        <span class="offering-row-body">
+          <span class="offering-row-title">${product.title}</span>
+          <span class="offering-row-spec">${product.badge}</span>
+        </span>
+        <span class="product-price-box">
+          <span class="price-amount" data-price-amount>${formattedPrice}</span>
+          <span class="price-cycle" data-price-cycle>${priceObj.cycle}</span>
+        </span>
+      </button>
+    `;
+  }).join('');
+
+  container.querySelectorAll('[data-view-specs]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      const prodId = e.currentTarget.getAttribute('data-view-specs');
+      openProductModal(prodId);
+    });
+  });
+}
+
+function updateHeroLedgerPrices() {
+  const currency = getCurrency();
+  const container = document.getElementById('hero-offering-list');
+  if (!container) return;
+
+  container.querySelectorAll('[data-view-specs]').forEach(row => {
+    const prodId = row.getAttribute('data-view-specs');
+    const product = PRODUCTS_DATA.find(p => p.id === prodId);
+    if (!product) return;
+
+    const priceObj = product.prices[currency];
+    const amountEl = row.querySelector('[data-price-amount]');
+    const cycleEl = row.querySelector('[data-price-cycle]');
+
+    if (amountEl) amountEl.textContent = formatPrice(priceObj.amount, currency);
+    if (cycleEl) cycleEl.textContent = priceObj.cycle;
+  });
+}
+
 function setupFilterTabs() {
   const tabs = [...document.querySelectorAll('[data-category-filter]')];
 

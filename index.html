@@ -11,17 +11,20 @@
   <meta name="keywords" content="asistente virtual inteligente, software POS colombia, city vpn wireguard, desarrollo de software medellin, apps android play store, optimizacion windows">
   <meta name="author" content="AVI Technologies">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://avitechnologies.co/">
+  <link rel="canonical" href="https://avitechnologies.site/">
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
   <link rel="mask-icon" href="assets/icons/favicon.svg" color="#00f2fe">
   <link rel="manifest" href="site.webmanifest">
 
+  <!-- Preload critical font (H1 hero, LCP element) -->
+  <link rel="preload" href="assets/fonts/outfit-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+
   <!-- Open Graph / Facebook / WhatsApp -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://avitechnologies.co/">
+  <meta property="og:url" content="https://avitechnologies.site/">
   <meta property="og:title" content="AVI Technologies — Software de Vanguardia y Agentes Autónomos">
   <meta property="og:description" content="Descubre el ecosistema AVI: Asistente autónomo con personalidad paisa, City VPN, POS comercial y desarrollo a la medida.">
-  <meta property="og:image" content="https://avitechnologies.co/assets/og/og-image.jpg">
+  <meta property="og:image" content="https://avitechnologies.site/assets/og/og-image.jpg">
   <meta property="og:image:width" content="1376">
   <meta property="og:image:height" content="768">
   <meta property="og:locale" content="es_CO">
@@ -29,10 +32,10 @@
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://avitechnologies.co/">
+  <meta property="twitter:url" content="https://avitechnologies.site/">
   <meta property="twitter:title" content="AVI Technologies — Software de Vanguardia y Agentes Autónomos">
   <meta property="twitter:description" content="Descubre el ecosistema AVI: Asistente autónomo con personalidad paisa, City VPN, POS comercial y desarrollo a la medida.">
-  <meta property="twitter:image" content="https://avitechnologies.co/assets/og/og-image.jpg">
+  <meta property="twitter:image" content="https://avitechnologies.site/assets/og/og-image.jpg">
 
   <!-- CSS Stylesheets -->
   <link rel="stylesheet" href="css/design-tokens.css">
@@ -47,10 +50,10 @@
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://avitechnologies.co/#organization",
+        "@id": "https://avitechnologies.site/#organization",
         "name": "AVI Technologies",
-        "url": "https://avitechnologies.co/",
-        "logo": "https://avitechnologies.co/assets/og/og-image.jpg",
+        "url": "https://avitechnologies.site/",
+        "logo": "https://avitechnologies.site/assets/og/og-image.jpg",
         "description": "Empresa especializada en software autónomo, seguridad de redes, sistemas POS y desarrollo a la medida.",
         "address": {
           "@type": "PostalAddress",
@@ -61,14 +64,14 @@
         "contactPoint": {
           "@type": "ContactPoint",
           "contactType": "technical support",
-          "telephone": "+57-300-000-0000",
+          "telephone": "+57-302-757-9098",
           "availableLanguage": ["Spanish", "English"]
         }
       },
       {
         "@type": "LocalBusiness",
         "name": "AVI Technologies",
-        "image": "https://avitechnologies.co/assets/og/og-image.jpg",
+        "image": "https://avitechnologies.site/assets/og/og-image.jpg",
         "priceRange": "$$",
         "address": {
           "@type": "PostalAddress",
@@ -160,14 +163,18 @@
             </div>
 
             <h1 class="hero-title">
-              Software de Vanguardia y <span class="text-gradient">Agentes Autónomos</span>
+              Cinco soluciones de software,<br>un mismo <span class="text-gradient">estándar de ingeniería</span>
             </h1>
 
             <p class="hero-desc">
-              Impulsamos negocios y usuarios con tecnología de alto impacto: el asistente autónomo <strong>AVI</strong> con personalidad propia, privacidad con <strong>WireGuard</strong>, sistemas POS comerciales y desarrollo de ingeniería a la medida.
+              Agente autónomo <strong>AVI</strong>, VPN con <strong>WireGuard</strong>, sistemas POS, optimización de Windows y desarrollo a la medida — cada línea con alcance, especificaciones técnicas y precio definidos. Sin relleno, sin cifras infladas.
             </p>
 
             <div class="hero-ctas">
+              <a href="#" id="hero-whatsapp-cta" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.972.53 1.776.813 2.796.813 3.183 0 5.769-2.587 5.769-5.766 0-3.18-2.586-5.766-5.769-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.823 0-3.539-.49-5.023-1.345l-5.977 1.564 1.592-5.823c-.933-1.529-1.468-3.324-1.468-5.244 0-5.514 4.486-10 10-10s10 4.486 10 10z"/></svg>
+                Hablar por WhatsApp
+              </a>
               <a href="#catalogo" class="btn btn-primary btn-lg">Explorar Catálogo</a>
               <a href="#cotizador" class="btn btn-secondary btn-lg">Cotizador Interactivo</a>
             </div>
@@ -184,65 +191,84 @@
             </div>
           </div>
 
-          <!-- Right Column: Live AVI Simulator Card -->
-          <div class="hero-interactive-col" id="avi-simulador">
-            <div class="avi-simulator-card" role="region" aria-label="Simulador interactivo de AVI Assistant">
-              
-              <div class="simulator-header">
-                <div class="simulator-agent-info">
-                  <div class="agent-avatar" aria-hidden="true">AVI</div>
-                  <div class="agent-details">
-                    <h4>AVI — Asistente Autónomo</h4>
-                    <p><span class="badge-live-pulse"></span> Demo Interactiva</p>
-                  </div>
-                </div>
-                <span class="badge badge-cyan">v2.4 Core</span>
+          <!-- Right Column: Offering Ledger — what's actually being sold, real specs and prices -->
+          <div class="hero-offering-col">
+            <div class="offering-ledger-card" role="region" aria-label="Resumen del ecosistema de productos">
+              <div class="offering-ledger-header">
+                <span>El ecosistema — 5 líneas de producto</span>
+                <span class="offering-ledger-currency-hint">COP · USD</span>
               </div>
-
-              <!-- Animated Voice Waveform Canvas -->
-              <div class="orb-canvas-container">
-                <canvas id="avi-orb-canvas" width="400" height="140" aria-label="Visualizador interactivo de onda de voz"></canvas>
+              <div id="hero-offering-list" class="offering-ledger-list">
+                <!-- Rendered by catalog.js from PRODUCTS_DATA — never hardcode prices here -->
               </div>
-
-              <!-- Dialog Output Box -->
-              <div class="simulator-dialog-box" id="avi-dialog-output" aria-live="polite">
-                <span class="dialog-speaker">AVI:</span>
-                <span class="dialog-text">Iniciando interfaz conversacional...</span>
-                <span class="dialog-cursor" aria-hidden="true"></span>
-              </div>
-
-              <!-- Free-text Query Input -->
-              <form class="simulator-input-form" id="avi-query-form">
-                <label for="avi-query-input" class="sr-only">Escribe tu pregunta para AVI</label>
-                <input type="text" id="avi-query-input" class="simulator-input" placeholder="Escribe tu pregunta para AVI..." maxlength="140" autocomplete="off">
-                <button type="submit" class="simulator-input-submit" aria-label="Enviar pregunta a AVI">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-                </button>
-              </form>
-
-              <!-- Transparent Fallback Action -->
-              <div class="simulator-fallback-action" id="avi-fallback-action">
-                <a href="#" id="avi-fallback-wa-link" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="width: 100%;">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.972.53 1.776.813 2.796.813 3.183 0 5.769-2.587 5.769-5.766 0-3.18-2.586-5.766-5.769-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.823 0-3.539-.49-5.023-1.345l-5.977 1.564 1.592-5.823c-.933-1.529-1.468-3.324-1.468-5.244 0-5.514 4.486-10 10-10s10 4.486 10 10z"/></svg>
-                  Consultar esta duda con un Ingeniero en WhatsApp
-                </a>
-              </div>
-
-              <!-- Suggestion Chips for Real Business Cases -->
-              <div class="simulator-chips-wrap">
-                <div class="simulator-chips-label">Prueba rápida con casos reales:</div>
-                <div class="simulator-chips">
-                  <button type="button" class="chip-btn" data-avi-query="¿Qué puedes hacer en mi PC?">¿Qué haces en PC?</button>
-                  <button type="button" class="chip-btn" data-avi-query="Precios y suscripciones">Ver Precios</button>
-                  <button type="button" class="chip-btn" data-avi-query="Cotízame una app móvil Android">Crear App Android</button>
-                  <button type="button" class="chip-btn" data-avi-query="¿Cómo funciona el Sistema POS?">Sistema POS</button>
-                  <button type="button" class="chip-btn" data-avi-query="Optimizar mi Windows">Optimizar Windows</button>
-                </div>
-              </div>
-
             </div>
           </div>
 
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         2b. AVI Assistant Live Simulator
+         ======================================================================= -->
+    <section id="avi-simulador" class="avi-simulator-section">
+      <div class="container">
+        <div class="avi-simulator-section-inner">
+          <div class="avi-simulator-card" role="region" aria-label="Simulador interactivo de AVI Assistant">
+
+            <div class="simulator-header">
+              <div class="simulator-agent-info">
+                <div class="agent-avatar" aria-hidden="true">AVI</div>
+                <div class="agent-details">
+                  <h4>AVI — Asistente Autónomo</h4>
+                  <p><span class="badge-live-pulse"></span> Demo Interactiva</p>
+                </div>
+              </div>
+              <span class="badge badge-cyan">v2.4 Core</span>
+            </div>
+
+            <!-- Animated Voice Waveform Canvas -->
+            <div class="orb-canvas-container">
+              <canvas id="avi-orb-canvas" width="400" height="140" aria-label="Visualizador interactivo de onda de voz"></canvas>
+            </div>
+
+            <!-- Dialog Output Box -->
+            <div class="simulator-dialog-box" id="avi-dialog-output" aria-live="polite">
+              <span class="dialog-speaker">AVI:</span>
+              <span class="dialog-text">Iniciando interfaz conversacional...</span>
+              <span class="dialog-cursor" aria-hidden="true"></span>
+            </div>
+
+            <!-- Free-text Query Input -->
+            <form class="simulator-input-form" id="avi-query-form">
+              <label for="avi-query-input" class="sr-only">Escribe tu pregunta para AVI</label>
+              <input type="text" id="avi-query-input" class="simulator-input" placeholder="Escribe tu pregunta para AVI..." maxlength="140" autocomplete="off">
+              <button type="submit" class="simulator-input-submit" aria-label="Enviar pregunta a AVI">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+
+            <!-- Transparent Fallback Action -->
+            <div class="simulator-fallback-action" id="avi-fallback-action">
+              <a href="#" id="avi-fallback-wa-link" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.972.53 1.776.813 2.796.813 3.183 0 5.769-2.587 5.769-5.766 0-3.18-2.586-5.766-5.769-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.823 0-3.539-.49-5.023-1.345l-5.977 1.564 1.592-5.823c-.933-1.529-1.468-3.324-1.468-5.244 0-5.514 4.486-10 10-10s10 4.486 10 10z"/></svg>
+                Consultar esta duda con un Ingeniero en WhatsApp
+              </a>
+            </div>
+
+            <!-- Suggestion Chips for Real Business Cases -->
+            <div class="simulator-chips-wrap">
+              <div class="simulator-chips-label">Prueba rápida con casos reales:</div>
+              <div class="simulator-chips">
+                <button type="button" class="chip-btn" data-avi-query="¿Qué puedes hacer en mi PC?">¿Qué haces en PC?</button>
+                <button type="button" class="chip-btn" data-avi-query="Precios y suscripciones">Ver Precios</button>
+                <button type="button" class="chip-btn" data-avi-query="Cotízame una app móvil Android">Crear App Android</button>
+                <button type="button" class="chip-btn" data-avi-query="¿Cómo funciona el Sistema POS?">Sistema POS</button>
+                <button type="button" class="chip-btn" data-avi-query="Optimizar mi Windows">Optimizar Windows</button>
+              </div>
+            </div>
+
+          </div>
         </div>
       </div>
     </section>

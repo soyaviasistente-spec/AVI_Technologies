@@ -3,10 +3,9 @@
  * Dual-currency independent pricing lists (COP & USD).
  */
 
-// TODO: reemplazar por el número real de WhatsApp Business antes de publicar.
 // Único lugar del código donde vive este dato — todo enlace de WhatsApp del sitio lo lee de aquí.
 export const CONTACT = {
-  whatsappNumber: "573000000000"
+  whatsappNumber: "573027579098"
 };
 
 export function buildWhatsAppLink(message, utmSource) {

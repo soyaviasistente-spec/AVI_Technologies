@@ -12,6 +12,9 @@
   <meta name="author" content="AVI Technologies">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://avitechnologies.co/">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="mask-icon" href="assets/icons/favicon.svg" color="#00f2fe">
+  <link rel="manifest" href="site.webmanifest">
 
   <!-- Open Graph / Facebook / WhatsApp -->
   <meta property="og:type" content="website">
@@ -19,6 +22,8 @@
   <meta property="og:title" content="AVI Technologies — Software de Vanguardia y Agentes Autónomos">
   <meta property="og:description" content="Descubre el ecosistema AVI: Asistente autónomo con personalidad paisa, City VPN, POS comercial y desarrollo a la medida.">
   <meta property="og:image" content="https://avitechnologies.co/assets/og/og-image.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="AVI Technologies">
 
@@ -206,6 +211,15 @@
                 <span class="dialog-cursor" aria-hidden="true"></span>
               </div>
 
+              <!-- Free-text Query Input -->
+              <form class="simulator-input-form" id="avi-query-form">
+                <label for="avi-query-input" class="sr-only">Escribe tu pregunta para AVI</label>
+                <input type="text" id="avi-query-input" class="simulator-input" placeholder="Escribe tu pregunta para AVI..." maxlength="140" autocomplete="off">
+                <button type="submit" class="simulator-input-submit" aria-label="Enviar pregunta a AVI">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+              </form>
+
               <!-- Transparent Fallback Action -->
               <div class="simulator-fallback-action" id="avi-fallback-action">
                 <a href="#" id="avi-fallback-wa-link" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="width: 100%;">
@@ -352,7 +366,7 @@
             </div>
 
             <div style="margin-top: 16px; display: flex; justify-content: flex-end;">
-              <a href="https://wa.me/573000000000?text=Hola%20AVI%20Technologies,%20deseo%20agendar%20una%20optimizaci%C3%B3n%20profunda%20de%20mi%20computador%20con%20Windows" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <a href="#" id="tuning-whatsapp-cta" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                 Agendar Optimización ($75.000 COP)
               </a>
             </div>
@@ -669,7 +683,7 @@
   <!-- =========================================================================
        10. Floating WhatsApp Action Button
        ========================================================================= -->
-  <a href="https://wa.me/573000000000?text=Hola%20AVI%20Technologies,%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Abrir chat directo de WhatsApp">
+  <a href="#" id="floating-whatsapp-btn" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Abrir chat directo de WhatsApp">
     <svg viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.972.53 1.776.813 2.796.813 3.183 0 5.769-2.587 5.769-5.766 0-3.18-2.586-5.766-5.769-5.766zm9.969 5.766c0 5.514-4.486 10-10 10-1.823 0-3.539-.49-5.023-1.345l-5.977 1.564 1.592-5.823c-.933-1.529-1.468-3.324-1.468-5.244 0-5.514 4.486-10 10-10s10 4.486 10 10z"/></svg>
     <span>Chat WhatsApp</span>
   </a>

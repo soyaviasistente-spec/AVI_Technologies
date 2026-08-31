@@ -3,6 +3,41 @@
  * Dual-currency independent pricing lists (COP & USD).
  */
 
+// TODO: reemplazar por el número real de WhatsApp Business antes de publicar.
+// Único lugar del código donde vive este dato — todo enlace de WhatsApp del sitio lo lee de aquí.
+export const CONTACT = {
+  whatsappNumber: "573000000000"
+};
+
+export function buildWhatsAppLink(message, utmSource) {
+  let url = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  if (utmSource) url += `&utm_source=${utmSource}`;
+  return url;
+}
+
+export const SPEC_LABELS = {
+  platform: "Plataforma",
+  architecture: "Arquitectura",
+  security: "Seguridad",
+  latency: "Latencia",
+  encryption: "Cifrado",
+  protocols: "Protocolos",
+  throughput: "Velocidad",
+  jurisdiction: "Jurisdicción",
+  hardware: "Hardware",
+  printing: "Impresión",
+  cloudSync: "Sincronización en la nube",
+  backup: "Copias de seguridad",
+  compatibility: "Compatibilidad",
+  methodology: "Metodología",
+  safety: "Seguridad del sistema",
+  support: "Soporte",
+  stack: "Stack tecnológico",
+  mobile: "Desarrollo móvil",
+  databases: "Bases de datos",
+  deliverables: "Entregables"
+};
+
 export const PRODUCTS_DATA = [
   {
     id: "avi-assistant",

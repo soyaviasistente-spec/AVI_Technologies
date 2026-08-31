@@ -7,6 +7,7 @@ import { initA11y } from './a11y.js';
 import { initAviSimulator } from './avi-simulator.js';
 import { initCatalog } from './catalog.js';
 import { initQuoter } from './quoter.js';
+import { buildWhatsAppLink } from './data.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   // Initialize Core Subsystems
@@ -15,6 +16,16 @@ document.addEventListener('DOMContentLoaded', () => {
   initAviSimulator();
   initCatalog();
   initQuoter();
+
+  // Static WhatsApp CTAs (dynamic ones are set by catalog.js / quoter.js / avi-simulator.js)
+  const floatingWa = document.getElementById('floating-whatsapp-btn');
+  if (floatingWa) {
+    floatingWa.href = buildWhatsAppLink('Hola AVI Technologies, deseo más información sobre sus servicios', 'floating_button');
+  }
+  const tuningWa = document.getElementById('tuning-whatsapp-cta');
+  if (tuningWa) {
+    tuningWa.href = buildWhatsAppLink('Hola AVI Technologies, deseo agendar una optimización profunda de mi computador con Windows', 'tuning_showcase');
+  }
 
   // Sticky Header Scroll State
   const header = document.querySelector('.site-header');
@@ -54,7 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      
+
       // Honeypot check
       const honeypot = document.getElementById('form-honeypot');
       if (honeypot && honeypot.value.trim() !== '') {
@@ -73,13 +84,26 @@ document.addEventListener('DOMContentLoaded', () => {
       const email = document.getElementById('contact-email').value;
       const message = document.getElementById('contact-message').value;
 
+      // Registro server-side del lead — no bloquea el flujo si falla (WhatsApp sigue siendo el canal principal)
+      fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          website_url: honeypot ? honeypot.value : '',
+          habeas_consent: habeasCheck ? habeasCheck.checked : false
+        })
+      }).catch(err => console.warn('No se pudo registrar el lead en el servidor:', err));
+
       // Construct WhatsApp direct message
       const waMsg = `*Nuevo Contacto Web — AVI Technologies*
 • Nombre: ${name}
 • Email: ${email}
 • Mensaje: ${message}`;
 
-      const waUrl = `https://wa.me/573000000000?text=${encodeURIComponent(waMsg)}&utm_source=contact_form`;
+      const waUrl = buildWhatsAppLink(waMsg, 'contact_form');
 
       if (formFeedback) {
         formFeedback.style.display = 'block';

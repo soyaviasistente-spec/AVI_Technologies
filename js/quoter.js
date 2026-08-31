@@ -4,6 +4,7 @@
  */
 
 import { getCurrency, formatPrice } from './currency.js';
+import { buildWhatsAppLink } from './data.js';
 
 const BASE_RATES = {
   cop: {
@@ -110,6 +111,6 @@ export function calculateQuote() {
 
 Hola, quiero formalizar esta propuesta y revisar los detalles técnicos.`;
 
-    quoteWaBtn.href = `https://wa.me/573000000000?text=${encodeURIComponent(msg)}&utm_source=quoter_calculator`;
+    quoteWaBtn.href = buildWhatsAppLink(msg, 'quoter_calculator');
   }
 }

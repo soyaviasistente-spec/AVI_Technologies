@@ -3,7 +3,7 @@
  * Filter tabs with aria-live, dual-currency updates, and detailed spec modal.
  */
 
-import { PRODUCTS_DATA } from './data.js';
+import { PRODUCTS_DATA, SPEC_LABELS, buildWhatsAppLink } from './data.js';
 import { getCurrency, formatPrice } from './currency.js';
 import { openModal } from './a11y.js';
 
@@ -20,21 +20,34 @@ export function initCatalog() {
 }
 
 function setupFilterTabs() {
-  const tabs = document.querySelectorAll('[data-category-filter]');
-  tabs.forEach(tab => {
-    tab.addEventListener('click', (e) => {
-      tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
-      const target = e.currentTarget;
-      target.setAttribute('aria-selected', 'true');
-      activeCategory = target.getAttribute('data-category-filter');
-      renderCatalog();
+  const tabs = [...document.querySelectorAll('[data-category-filter]')];
 
-      // Announce filter count to screen readers
-      const countEl = document.getElementById('catalog-a11y-announcer');
-      const filtered = getFilteredProducts();
-      if (countEl) {
-        countEl.textContent = `Mostrando ${filtered.length} productos para la categoría ${target.textContent.trim()}`;
-      }
+  const selectTab = (target) => {
+    tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
+    target.setAttribute('aria-selected', 'true');
+    activeCategory = target.getAttribute('data-category-filter');
+    renderCatalog();
+
+    // Announce filter count to screen readers
+    const countEl = document.getElementById('catalog-a11y-announcer');
+    const filtered = getFilteredProducts();
+    if (countEl) {
+      countEl.textContent = `Mostrando ${filtered.length} productos para la categoría ${target.textContent.trim()}`;
+    }
+  };
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', (e) => selectTab(e.currentTarget));
+
+    // Roving arrow-key navigation (WAI-ARIA APG tabs pattern)
+    tab.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      const nextIndex = e.key === 'ArrowRight'
+        ? (i + 1) % tabs.length
+        : (i - 1 + tabs.length) % tabs.length;
+      tabs[nextIndex].focus();
+      selectTab(tabs[nextIndex]);
     });
   });
 }
@@ -91,7 +104,7 @@ function renderCatalog() {
           </div>
           <div style="display: flex; gap: 8px;">
             <button type="button" class="btn btn-secondary btn-sm" data-view-specs="${product.id}">Ver Ficha</button>
-            <a href="https://wa.me/573000000000?text=${encodeURIComponent(`Hola AVI Technologies, me interesa adquirir o cotizar: ${product.title}`)}&utm_source=catalog_${product.id}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Cotizar</a>
+            <a href="${buildWhatsAppLink(`Hola AVI Technologies, me interesa adquirir o cotizar: ${product.title}`, `catalog_${product.id}`)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Cotizar</a>
           </div>
         </div>
       </article>
@@ -145,13 +158,13 @@ function openProductModal(productId) {
   const specsList = document.getElementById('modal-product-specs');
   specsList.innerHTML = Object.entries(product.technicalSpecs).map(([key, val]) => `
     <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-subtle); padding: 6px 0; font-size: 0.85rem;">
-      <strong style="text-transform: capitalize; color: var(--text-secondary);">${key}:</strong>
+      <strong style="color: var(--text-secondary);">${SPEC_LABELS[key] || key}:</strong>
       <span style="font-family: var(--font-mono); color: var(--accent-cyan);">${val}</span>
     </div>
   `).join('');
 
   const waBtn = document.getElementById('modal-product-cta');
-  waBtn.href = `https://wa.me/573000000000?text=${encodeURIComponent(`Hola equipo AVI Technologies, quiero solicitar una demostración / cotización formal de: ${product.title}`)}&utm_source=modal_${product.id}`;
+  waBtn.href = buildWhatsAppLink(`Hola equipo AVI Technologies, quiero solicitar una demostración / cotización formal de: ${product.title}`, `modal_${product.id}`);
 
   openModal('product-specs-modal');
 }

@@ -4,7 +4,7 @@
  * deterministic business rails, and conversion fallback to WhatsApp.
  */
 
-import { AVI_SIMULATOR_INTENTS, AVI_FALLBACK_RESPONSE } from './data.js';
+import { AVI_SIMULATOR_INTENTS, AVI_FALLBACK_RESPONSE, buildWhatsAppLink } from './data.js';
 
 let canvas, ctx;
 let animationFrameId;
@@ -29,6 +29,19 @@ export function initAviSimulator() {
       handleUserQuery(query);
     });
   });
+
+  // Free-text query input
+  const queryForm = document.getElementById('avi-query-form');
+  const queryInput = document.getElementById('avi-query-input');
+  if (queryForm && queryInput) {
+    queryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const value = queryInput.value.trim();
+      if (!value || isTyping) return;
+      handleUserQuery(value);
+      queryInput.value = '';
+    });
+  }
 
   // Window resize
   window.addEventListener('resize', setupCanvasSize);
@@ -212,7 +225,6 @@ function setupFallbackWhatsApp(queryText) {
   const fallbackLink = document.getElementById('avi-fallback-wa-link');
   if (!fallbackBox || !fallbackLink) return;
 
-  const msg = encodeURIComponent(`Hola equipo AVI Technologies, estuve probando el simulador de AVI y tengo una consulta: "${queryText}"`);
-  fallbackLink.href = `https://wa.me/573000000000?text=${msg}&utm_source=avi_simulator_fallback`;
+  fallbackLink.href = buildWhatsAppLink(`Hola equipo AVI Technologies, estuve probando el simulador de AVI y tengo una consulta: "${queryText}"`, 'avi_simulator_fallback');
   fallbackBox.classList.add('active');
 }

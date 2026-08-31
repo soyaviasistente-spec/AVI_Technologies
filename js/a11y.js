@@ -5,6 +5,29 @@
 let activeModal = null;
 let lastFocusedElement = null;
 
+function getFocusable(container) {
+  return [...container.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')]
+    .filter(el => !el.disabled && el.offsetParent !== null);
+}
+
+function trapFocus(e) {
+  if (e.key !== 'Tab' || !activeModal) return;
+
+  const focusable = getFocusable(activeModal);
+  if (focusable.length === 0) return;
+
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+
+  if (e.shiftKey && document.activeElement === first) {
+    e.preventDefault();
+    last.focus();
+  } else if (!e.shiftKey && document.activeElement === last) {
+    e.preventDefault();
+    first.focus();
+  }
+}
+
 export function openModal(modalId) {
   const modal = document.getElementById(modalId);
   if (!modal) return;
@@ -14,8 +37,7 @@ export function openModal(modalId) {
   modal.classList.add('active');
   modal.setAttribute('aria-hidden', 'false');
 
-  // Focus trap
-  const focusable = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+  const focusable = getFocusable(modal);
   if (focusable.length > 0) {
     focusable[0].focus();
   }
@@ -38,11 +60,13 @@ export function closeModal() {
 }
 
 export function initA11y() {
-  // Global Escape key listener
+  // Global Escape key + focus-trap listener
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && activeModal) {
       closeModal();
+      return;
     }
+    trapFocus(e);
   });
 
   // Overlay click to close
